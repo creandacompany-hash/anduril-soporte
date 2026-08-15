@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ANDURIL — Soporte y privacidad</title>
+<meta name="description" content="Soporte, preguntas frecuentes y politica de privacidad de ANDURIL, la app de organizacion personal 100% local.">
+<meta name="theme-color" content="#0a0a0a">
+<style>
+  :root {
+    --bg: #0a0a0a;
+    --surface: #141414;
+    --border: #262626;
+    --text: #fafafa;
+    --muted: #a3a3a3;
+    --accent: #fafafa;
+    --serif: Georgia, "Times New Roman", Times, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 56px 24px 80px; }
+  header { border-bottom: 1px solid var(--border); padding-bottom: 32px; margin-bottom: 40px; }
+  .mark {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 56px; height: 56px; border-radius: 14px;
+    background: var(--surface); border: 1px solid var(--border);
+    margin-bottom: 20px;
+  }
+  h1 { font-family: var(--serif); font-size: 2.1rem; letter-spacing: -0.01em; margin: 0 0 8px; }
+  h2 {
+    font-family: var(--serif); font-size: 1.4rem; margin: 48px 0 16px;
+    padding-top: 24px; border-top: 1px solid var(--border);
+  }
+  h3 { font-size: 1.02rem; font-weight: 600; margin: 28px 0 6px; }
+  p, li { color: var(--muted); margin: 0 0 14px; }
+  h1 + p.lead { color: var(--text); font-size: 1.08rem; margin-bottom: 0; }
+  a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+  ul { padding-left: 22px; margin: 0 0 14px; }
+  strong { color: var(--text); font-weight: 600; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 12px; padding: 24px; margin: 24px 0;
+  }
+  .card p:last-child { margin-bottom: 0; }
+  .email { font-size: 1.12rem; font-weight: 600; color: var(--text); word-break: break-all; }
+  footer {
+    margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--border);
+    color: var(--muted); font-size: 0.88rem;
+  }
+  footer p { margin-bottom: 6px; }
+  @media (max-width: 600px) {
+    body { font-size: 16px; }
+    .wrap { padding: 40px 20px 64px; }
+    h1 { font-size: 1.75rem; }
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #ffffff; --surface: #fafafa; --border: #e5e5e5;
+      --text: #171717; --muted: #525252; --accent: #171717;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="mark" aria-hidden="true">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M14.5 17.5 4 22l4.5-10.5L18 2l4 4-9.5 9.5"/>
+        <path d="m8.5 11.5 4 4"/>
+      </svg>
+    </div>
+    <h1>ANDURIL — Soporte</h1>
+    <p class="lead">Organizacion personal: planner semanal, habitos, tareas, metas, finanzas y notas. Todo guardado en tu dispositivo.</p>
+  </header>
+
+  <h2 id="contacto">Contacto</h2>
+  <p>Para dudas, fallos o sugerencias, escribe a:</p>
+  <div class="card">
+    <p class="email"><a href="mailto:creanda.company@gmail.com">creanda.company@gmail.com</a></p>
+    <p>Respondemos en un plazo de 2 a 3 dias laborables. Si reportas un fallo, indica el modelo de dispositivo, la version de iOS y los pasos para reproducirlo.</p>
+  </div>
+
+  <h2 id="faq">Preguntas frecuentes</h2>
+
+  <h3>¿Donde se guardan mis datos?</h3>
+  <p>Solo en tu dispositivo. ANDURIL no tiene servidores ni cuentas de usuario: no se envia nada a internet. Toda la informacion vive en el almacenamiento local de la app.</p>
+
+  <h3>¿Como hago una copia de seguridad?</h3>
+  <p>Entra en <strong>Portafolio</strong> y usa <strong>Exportar JSON</strong>. Se genera un fichero con todos tus datos que puedes guardar donde quieras.</p>
+
+  <h3>¿Como restauro una copia?</h3>
+  <p>En <strong>Portafolio</strong>, usa <strong>Importar JSON</strong> y elige el fichero. Ten en cuenta que la importacion <strong>reemplaza</strong> los datos actuales, asi que exporta antes si quieres conservarlos.</p>
+
+  <h3>¿Pierdo mis datos si desinstalo la app?</h3>
+  <p>Si. Como todo se guarda dentro de la app, al desinstalarla se borra la informacion. Exporta una copia antes de desinstalar o de cambiar de dispositivo.</p>
+
+  <h3>¿Se sincroniza entre mi iPhone y mi iPad?</h3>
+  <p>No. Cada dispositivo tiene sus propios datos. Para pasarlos de uno a otro, exporta el JSON en el primero e importalo en el segundo.</p>
+
+  <h3>¿Como borro toda mi informacion?</h3>
+  <p>Desinstala la app: eso elimina por completo todos los datos, sin dejar nada en ningun servidor porque nunca salieron del dispositivo.</p>
+
+  <h3>¿Que necesito para usarla?</h3>
+  <p>iOS o iPadOS 14.0 o superior. No hace falta conexion a internet ni crear ninguna cuenta.</p>
+
+  <h2 id="privacidad">Politica de privacidad</h2>
+  <p><strong>ANDURIL no recopila ningun dato personal.</strong></p>
+  <ul>
+    <li><strong>Datos que recogemos:</strong> ninguno. No hay registro, ni cuentas, ni perfiles.</li>
+    <li><strong>Datos que se envian a internet:</strong> ninguno. La app funciona entera sin conexion.</li>
+    <li><strong>Analitica y rastreo:</strong> no hay. Sin SDK de analitica, sin publicidad, sin identificadores de seguimiento.</li>
+    <li><strong>Terceros:</strong> no compartimos informacion con nadie, porque no la tenemos.</li>
+    <li><strong>Tus datos:</strong> lo que escribes en la app (tareas, habitos, notas, movimientos financieros, metas) se guarda solo en el almacenamiento local de tu dispositivo, bajo tu control.</li>
+    <li><strong>Menores:</strong> la app no recoge datos de nadie, incluidos menores de 13 anos.</li>
+  </ul>
+  <p>Si esta politica cambia, se actualizara esta pagina indicando la fecha. Para cualquier consulta sobre privacidad, escribe a <a href="mailto:creanda.company@gmail.com">creanda.company@gmail.com</a>.</p>
+
+  <h2 id="english">Support — English</h2>
+  <p><strong>ANDURIL</strong> is a personal organization app (weekly planner, habits, tasks, goals, finances and notes). It runs entirely on your device.</p>
+  <ul>
+    <li><strong>Contact:</strong> <a href="mailto:creanda.company@gmail.com">creanda.company@gmail.com</a> — we reply within 2-3 business days.</li>
+    <li><strong>Privacy:</strong> the app collects no personal data, has no accounts or servers, sends nothing over the network, and includes no analytics or tracking. All content stays in the device's local storage.</li>
+    <li><strong>Backup:</strong> open <em>Portafolio</em> and use <em>Exportar JSON</em> to save a full backup; <em>Importar JSON</em> restores it (replacing current data).</li>
+    <li><strong>Deleting your data:</strong> uninstalling the app removes everything, since no data ever leaves the device.</li>
+    <li><strong>Requirements:</strong> iOS / iPadOS 14.0 or later. No internet connection or account required.</li>
+  </ul>
+
+  <footer>
+    <p>ANDURIL — Creanda</p>
+    <p>Ultima actualizacion: 15 de agosto de 2026</p>
+  </footer>
+
+</div>
+</body>
+</html>
