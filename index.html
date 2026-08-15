@@ -41,6 +41,9 @@
     font-family: var(--serif); font-size: 1.4rem; margin: 48px 0 16px;
     padding-top: 24px; border-top: 1px solid var(--border);
   }
+  /* La cabecera ya cierra con su propia linea: la del primer h2 dejaria dos
+     reglas seguidas con una banda vacia en medio. */
+  header + h2 { border-top: none; padding-top: 0; margin-top: 0; }
   h3 { font-size: 1.02rem; font-weight: 600; margin: 28px 0 6px; }
   p, li { color: var(--muted); margin: 0 0 14px; }
   h1 + p.lead { color: var(--text); font-size: 1.08rem; margin-bottom: 0; }
